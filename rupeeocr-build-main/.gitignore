@@ -4,3 +4,7 @@ backend/venv/
 .next/
 __pycache__/
 .env
+
+.env*.local
+.DS_Store
+*.tsbuildinfo
